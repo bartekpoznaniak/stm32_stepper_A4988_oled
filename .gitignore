@@ -4,3 +4,14 @@ log.txt
 *.launch
 *.tmp
 *.bak
+.settings/
+EWARM/
+stm32-ssd1306-master/
+Drivers/CMSIS/Core/
+Drivers/CMSIS/Core_A/
+Drivers/CMSIS/DSP/
+Drivers/CMSIS/Lib/
+Drivers/CMSIS/NN/
+Drivers/CMSIS/RTOS/
+Drivers/CMSIS/RTOS2/
+Drivers/CMSIS/docs/
