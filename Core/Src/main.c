@@ -621,7 +621,7 @@ int main(void)
             ssd1306_WriteString("MOVE FROM B10", Font_7x10, White);
             ssd1306_UpdateScreen();
 
-            Stepper_Move(0, 4000, DIR_CW, 1100);
+            Stepper_Move(0, 4000, DIR_CW, 1500);
             HAL_Delay(300);
         }
         else if (b1 == GPIO_PIN_RESET)
